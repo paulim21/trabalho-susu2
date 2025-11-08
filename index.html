@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio | Paulo Henrique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="logo"><a href="#sobre">Paulo Henrique</a></div>
+    <nav class="menu">
+      <a href="#sobre" class="ativo">Sobre</a>
+      <a href="#formacao">Educação</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="toggle">
+      <input type="checkbox" id="check" aria-label="Ativar modo escuro">
+      <label for="check" class="switch"></label>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre" class="sobre animar">
+      <div class="foto">
+        <img src="ASSETS/WhatsApp Image 2025-10-29 at 20.36.55.jpeg" alt="Foto de Paulo Henrique">
+      </div>
+      <div class="texto">
+        <h2>Sobre Mim</h2>
+        <p class="typing">Estudante de Informática </p>
+        <p><span class="destaque">Estudando para saber o que quero ser</span></p>
+        <p>Sou apaixonado por tecnologia e adoro interagir com a área. Atualmente estudo no Colégio Cotemig no curso técnico em Informática. Tenho interesse especial em hardware, mas também gosto muito de trabalhar com MySQL e banco de dados.</p>
+        <p>Desde pequeno sempre tive fascínio por computadores e componentes, o que me motiva a seguir aprendendo e evoluindo nesse ramo.</p>
+        <div class="contatos">
+          <p><strong>Email:</strong> 12402753@aluno.cotemig.com.br</p>
+          <p><strong>Telefone:</strong> (31) 99583-4990</p>
+          <div class="links">
+            <a href="https://github.com/paulim21">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacao" class="educacao animar">
+      <h2>Formação Acadêmica</h2>
+      <div class="linha"></div>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <h3>Técnico em Informática</h3>
+          <p>Colégio Cotemig</p>
+          <div class="edu-status">
+            <span class="status amarelo">Cursando</span>
+            <span class="periodo">2024 - 2026</span>
+          </div>
+        </div>
+        <div class="edu-card">
+          <h3>Ensino Médio</h3>
+          <p>Colégio Cotemig</p>
+          <div class="edu-status">
+            <span class="status verde">Em andamento</span>
+            <span class="periodo">2024 - 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="habilidades-page animar">
+      <h2>Minhas Habilidades</h2>
+      <div class="linha"></div>
+      <div class="skills-grid">
+        <div class="skill-card"><span class="icon"><img src="ASSETS/Java_programming_language_logo.svg.png" width="50"></span><p>Java</p></div>
+        <div class="skill-card"><span class="icon"><img src="ASSETS/1051277.png" width="60"></span><p>HTML5</p></div>
+        <div class="skill-card"><span class="icon"><img src="ASSETS/CSS3_logo_and_wordmark.svg.png" width="60"></span><p>CSS3</p></div>
+        <div class="skill-card"><span class="icon"><img src="ASSETS/Csharp_Logo.png" width="80"></span><p>C#</p></div>
+        <div class="skill-card"><span class="icon"><img src="ASSETS/Mysql_logo.png" width="100"></span><p>MySQL</p></div>
+        <div class="skill-card"><span class="icon"><img src="ASSETS/computer-hardware-basics.png" width="60"></span><p><a href="https://www.credly.com/badges/29d13f3f-dd24-4d01-92dd-5697175b7b62/public_url">Certificado Cisco Hardware</a></p></div>
+      </div>
+    </section>
+
+    <section id="contato" class="contato animar">
+      <h2>Entre em Contato</h2>
+      <div class="linha"></div>
+      <form id="formulario">
+        <input type="text" id="nome" placeholder="Seu nome" required>
+        <input type="email" id="email" placeholder="Seu e-mail" required>
+        <textarea id="mensagem" rows="4" placeholder="Sua mensagem" required></textarea>
+        <button type="submit">Enviar Mensagem</button>
+        <small id="msg"></small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© 2025 Paulo Henrique da Silva. Todos os direitos reservados.</p>
+  </footer>
+
+  <div id="modal"></div>
+  <script src="script.js"></script>
+</body>
+</html>
